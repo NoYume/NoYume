@@ -53,7 +53,7 @@
     </td>
     <td valign="middle">
       <br/>
-      <img src="https://nirzak-streak-stats.vercel.app/?user=NoYume&theme=city_lights&hide_border=true"/>
+      <img src="https://streak-stats.demolab.com?user=noyume&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
     </td>
   </tr>
 </table>
