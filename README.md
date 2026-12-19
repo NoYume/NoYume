@@ -69,13 +69,13 @@ Arnav Balaji, Arpit Bahety, Sriniket Ambatipudi, **Daniel Lam**, Junhong Xu, Rob
   <br>
   <img src="https://img.shields.io/badge/ROS%202-16181C?style=flat-square&logo=ros&logoColor=8FAAD0" alt="ROS 2" />
   <img src="https://img.shields.io/badge/MuJoCo-16181C?style=flat-square" alt="MuJoCo" />
-  <img src="https://img.shields.io/badge/RoboCasa%20%7C%20RoboSuite-16181C?style=flat-square" alt="RoboCasa and RoboSuite" />
+  <img src="https://img.shields.io/badge/RoboCasa-16181C?style=flat-square" alt="RoboCasa" />
   <img src="https://img.shields.io/badge/Isaac%20Sim-16181C?style=flat-square&logo=nvidia&logoColor=8FAAD0" alt="Isaac Sim" />
   <img src="https://img.shields.io/badge/Gazebo-16181C?style=flat-square" alt="Gazebo" />
   <img src="https://img.shields.io/badge/NVIDIA%20Jetson-16181C?style=flat-square&logo=nvidia&logoColor=8FAAD0" alt="NVIDIA Jetson" />
   <br>
   <img src="https://img.shields.io/badge/FastAPI-16181C?style=flat-square&logo=fastapi&logoColor=8FAAD0" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Postgres%20%2F%20pgvector-16181C?style=flat-square&logo=postgresql&logoColor=8FAAD0" alt="Postgres and pgvector" />
+  <img src="https://img.shields.io/badge/Postgres-16181C?style=flat-square&logo=postgresql&logoColor=8FAAD0" alt="Postgres" />
   <img src="https://img.shields.io/badge/React-16181C?style=flat-square&logo=react&logoColor=8FAAD0" alt="React" />
   <img src="https://img.shields.io/badge/Next.js-16181C?style=flat-square&logo=nextdotjs&logoColor=8FAAD0" alt="Next.js" />
   <img src="https://img.shields.io/badge/Docker-16181C?style=flat-square&logo=docker&logoColor=8FAAD0" alt="Docker" />
