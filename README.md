@@ -26,11 +26,10 @@ I work where robot learning meets production AI software.
 
 ### 經歷 &nbsp;experience
 
-- **[Salesforce](https://www.salesforce.com/agentforce/)**, Software Engineer Intern, Agentforce (Jun - Aug 2026): cut voice agent latency from 3.9s to 951ms with split model routing.
-- **[Lockheed Martin](https://www.lockheedmartin.com/)**, Software Engineer Intern, Modeling & Simulation (May - Aug 2025): built a VS Code assistant on Llama 3.3 70B and MCP that made code completion 23% faster for 18 engineers.
-- **[RobIn Lab](https://robin-lab.cs.utexas.edu/)**, Robotics Research Assistant (Jan 2025 - now): cut real-world damage 60% on a Franka Panda with damage-aware imitation learning.
-- **[Texas Robotics](https://robotics.utexas.edu/)**, Peer Mentor, Robot Learning (2026 - now): mentoring 12 first- and second-year researchers.
-- **[Texas Marine Robotics](https://texasmarinerobotics.com/)**, Lead Simulation Engineer (Jan 2026 - now): training a YOLO buoy detector for the boat's NVIDIA Jetson Orin Nano that scores 0.96 mAP50 on a held-out capture session.
+- **[Salesforce](https://www.salesforce.com/agentforce/)**, SWE Intern, Agentforce: Multi-agentic app for voice agents to settle different people's preference on eating
+- **[Lockheed Martin](https://www.lockheedmartin.com/)**, SWE Intern, Modeling & Simulation: LLM coding assistants and F-16 helmet display
+- **[RobIn Lab](https://robin-lab.cs.utexas.edu/)**, Robotics Research Assistant: helping robot arms break fewer things, in sim kitchens and on a Franka
+- **[Texas Marine Robotics](https://texasmarinerobotics.com/)**, Lead Simulation Engineer: teaching our autonomous boat to spot buoys on a tiny computer
 
 ### 研究 &nbsp;research
 
