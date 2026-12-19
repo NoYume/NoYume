@@ -26,16 +26,15 @@ I work where robot learning meets production AI software.
 
 ### 經歷 &nbsp;experience
 
-- **[Salesforce](https://www.salesforce.com/agentforce/)**, SWE Intern, Agentforce: Multi-agentic app for voice agents to settle different people's preference on eating
-- **[Lockheed Martin](https://www.lockheedmartin.com/)**, SWE Intern, Modeling & Simulation: LLM coding assistants and F-16 helmet display
-- **[RobIn Lab](https://robin-lab.cs.utexas.edu/)**, Robotics Research Assistant: helping robot arms break fewer things, in sim kitchens and on a Franka
+- **[Salesforce](https://www.salesforce.com/agentforce/)**, SWE Intern, Agentforce: multi-agentic app for voice agents to settle different people's preference on eating
+- **[Lockheed Martin](https://www.lockheedmartin.com/)**, SWE Intern, Modeling & Simulation: llm coding assistants and f-16 helmet display
+- **[RobIn Lab](https://robin-lab.cs.utexas.edu/)**, Robotics Research Assistant: helping robot arms break fewer things, in sim kitchens and on a franka
 - **[Texas Marine Robotics](https://texasmarinerobotics.com/)**, Lead Simulation Engineer: teaching our autonomous boat to spot buoys on a tiny computer
 
 ### 研究 &nbsp;research
 
 **OopsieVerse: A Safety Benchmark with Damage-Aware Simulation for Robot Manipulation**, RSS 2026<br>
 Arnav Balaji, Arpit Bahety, Sriniket Ambatipudi, **Daniel Lam**, Junhong Xu, Roberto Martín-Martín<br>
-I led the RoboCasa implementation: 23 damageable objects, 16 kitchen environments and 15 long-horizon tasks.<br>
 [Paper](https://arxiv.org/abs/2606.31993) | [Website](https://robin-lab.cs.utexas.edu/oopsieverse/) | [Code](https://github.com/UT-Austin-RobIn/oopsieverse)
 
 ### 現在 &nbsp;now
@@ -47,10 +46,10 @@ I led the RoboCasa implementation: 23 damageable objects, 16 kitchen environment
 
 ### 作品 &nbsp;projects
 
-- **[danielwlam.com](https://github.com/NoYume/daniellam)**: my personal site, built with Astro on Cloudflare Workers
-- **[GrubChat](https://github.com/GrubGroup/GrubChat)**: a voice-first app where each friend talks to their own AI agent about what to eat, and an orchestrator agent finds restaurants that suit the whole group
-- **[SBI Portal](https://github.com/utsbi/portal)**: the Sustainable Building Initiative's member portal; I built its AI assistant, which answers from SBI's files with hybrid vector and keyword search
-- **[Austin Sound Permits](https://github.com/dysonspheres/soundOrdinanceProject)**: machine learning on 6,000+ Austin sound permits from 2009-2025 with four classmates; my part showed why outdoor music venues wait about 70 days while concrete pours clear the same day
+- **[danielwlam.com](https://github.com/NoYume/daniellam)**, Personal Site: photos, music and a penguin that gets grumpy if you click it too much
+- **[GrubChat](https://github.com/GrubGroup/GrubChat)**, SITE Capstone: voice agents that get a group of friends to agree on where to eat
+- **[SBI Portal](https://github.com/utsbi/portal)**, Student Org: built the ai assistant that digs answers out of sbi's files
+- **[Austin Sound Permits](https://github.com/dysonspheres/soundOrdinanceProject)**, Class Project: why music venues wait about 70 days for a permit and concrete pours don't
 
 ### 技能 &nbsp;stack
 
