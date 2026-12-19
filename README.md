@@ -22,7 +22,7 @@
   <img src="https://komarev.com/ghpvc/?username=NoYume&style=flat-square&color=2A3B58&label=profile+views" alt="profile views" />
 </p>
 
-I work where robot learning meets production AI software.
+I enjoy working in the intersection of robot learning and production AI software :)
 
 ### 經歷 &nbsp;experience
 
