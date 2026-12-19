@@ -1,63 +1,91 @@
 <p align="center">
-  <img src="https://github.com/NoYume/NoYume/blob/112c90d68c0caab4373bba489a10b94ed56a79fb/media/darkcity.gif" />
+  <img src="https://raw.githubusercontent.com/NoYume/NoYume/112c90d68c0caab4373bba489a10b94ed56a79fb/media/darkcity.gif" alt="A night city street in pixel art" />
+</p>
+
+<h1 align="center">Daniel Lam</h1>
+
+<p align="center">
+  Computer Science at UT Austin, May 2028 · robotics research at the RobIn Lab
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6FA4FC&center=true&width=435&lines=hi+%F0%9F%91%8B;welcome+to+my+profile;check+out+some+of+my+projects...;star+and+follow+(if+you+want);thank+you!" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1200&color=8FAAD0&center=true&vCenter=true&width=460&lines=robot+learning+%2B+ai+agents;safe+robot+manipulation;buoy+detection+for+roboboat+2027;danielwlam.com" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1200&color=3E5F8A&center=true&vCenter=true&width=460&lines=robot+learning+%2B+ai+agents;safe+robot+manipulation;buoy+detection+for+roboboat+2027;danielwlam.com" alt="robot learning + ai agents, safe robot manipulation, buoy detection for roboboat 2027" />
+  </picture>
 </p>
 
 <p align="center">
-  <img alt="followers" title="Follow me on Github" src="https://img.shields.io/github/followers/NoYume?color=236ad3&style=for-the-badge&logo=github&label=Follow" height="27"/>
-  <img alt="views" title="Views" src="https://komarev.com/ghpvc/?username=NoYume&style=for-the-badge" height="27"/>
-  <img src="https://img.shields.io/github/stars/NoYume?label=Stars&style=for-the-badge" height="27" alt="stars">
+  <a href="https://www.danielwlam.com/"><img src="https://img.shields.io/badge/danielwlam.com-16181C?style=flat-square&logo=googlechrome&logoColor=8FAAD0" alt="website" /></a>
+  <a href="https://www.linkedin.com/in/danielwlam"><img src="https://img.shields.io/badge/LinkedIn-16181C?style=flat-square&logo=linkedin&logoColor=8FAAD0" alt="LinkedIn" /></a>
+  <a href="mailto:daniel.wingchi.lam@gmail.com"><img src="https://img.shields.io/badge/Email-16181C?style=flat-square&logo=gmail&logoColor=8FAAD0" alt="email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=NoYume&style=flat-square&color=2A3B58&label=profile+views" alt="profile views" />
 </p>
 
+I work where robot learning meets production AI software.
 
-<div align="center">
+### 經歷 &nbsp;experience
 
-# 💻 Tech Stack:
-<img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" height="27" alt="Python Badge"/>
-<img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" height="27" alt="C Badge"/>
-<img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" height="27" alt="C++ Badge"/>
-<img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" height="27" alt="TypeScript Badge"/>
-<img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" height="27" alt="JavaScript Badge"/>
-<img src="https://img.shields.io/badge/SQL-%234479A1.svg?style=for-the-badge&logo=postgresql&logoColor=white" height="27" alt="SQL Badge"/>
-<br>
-<img src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white" height="27" alt="PyTorch Badge"/>
-<img src="https://img.shields.io/badge/langgraph-%231C3C3C.svg?style=for-the-badge&logo=langgraph&logoColor=white" height="27" alt="LangGraph Badge"/>
-<img src="https://img.shields.io/badge/langchain-%231C3C3C.svg?style=for-the-badge&logo=langchain&logoColor=white" height="27" alt="LangChain Badge"/>
-<img src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white" height="27" alt="scikit-learn Badge"/>
-<img src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white" height="27" alt="NumPy Badge"/>
-<img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white" height="27" alt="Pandas Badge"/>
-<img src="https://img.shields.io/badge/OpenCV-%235C3EE8.svg?style=for-the-badge&logo=opencv&logoColor=white" height="27" alt="OpenCV Badge"/>
-<br>
-<img src="https://img.shields.io/badge/Isaac%20Sim-%2376B900.svg?style=for-the-badge&logo=nvidia&logoColor=white" height="27" alt="Isaac Sim Badge"/>
-<img src="https://img.shields.io/badge/MuJoCo-%23262D3D.svg?style=for-the-badge&logoColor=white" height="27" alt="MuJoCo Badge"/>
-<img src="https://img.shields.io/badge/RoboCasa%20%7C%20RoboSuite-%235A4FCF.svg?style=for-the-badge&logoColor=white" height="27" alt="RoboCasa and RoboSuite Badge"/>
-<img src="https://img.shields.io/badge/ros-%230A0FF9.svg?style=for-the-badge&logo=ros&logoColor=white" height="27" alt="ROS Badge"/>
-<br>
-<img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi" height="27" alt="FastAPI Badge"/>
-<img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" height="27" alt="Postgres Badge"/>
-<img src="https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white" height="27" alt="Next JS Badge"/>
-<img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" height="27" alt="Docker Badge"/>
-<img src="https://img.shields.io/badge/Supabase-%233FCF8E.svg?style=for-the-badge&logo=supabase&logoColor=white" height="27" alt="Supabase Badge"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" height="27" alt="Linux Badge"/>
-<img src="https://img.shields.io/badge/bash-%234EAA25.svg?style=for-the-badge&logo=gnubash&logoColor=white" height="27" alt="Bash Badge"/>
-<img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" height="27" alt="Git Badge"/>
+- **[Salesforce](https://www.salesforce.com/agentforce/)**, Software Engineer Intern, Agentforce (Jun - Aug 2026): voice agent latency from 3.9s to 951ms with split model routing
+- **[Lockheed Martin](https://www.lockheedmartin.com/)**, Software Engineer Intern, Modeling & Simulation (May - Aug 2025): a VS Code assistant on Llama 3.3 70B and MCP, 23% faster code completion for 18 engineers
+- **[RobIn Lab](https://robin-lab.cs.utexas.edu/)**, Robotics Research Assistant (Jan 2025 - now): robot manipulation safety with Prof. Roberto Martín-Martín; damage-aware imitation learning cut real-world damage 60% on a Franka Panda
+- **[Texas Robotics](https://robotics.utexas.edu/)**, Peer Mentor, Robot Learning (2026 - now): mentoring 12 first- and second-year researchers
+- **[Texas Marine Robotics](https://texasmarinerobotics.com/)**, Lead Simulation Engineer (Jan 2026 - now): a YOLO buoy detector for the boat's Jetson Orin Nano, 0.96 mAP50 on a held-out capture session
+- **[Sustainable Building Initiative](https://utsbi.org/)**, Director of Internal Technologies (Aug 2024 - Aug 2026): led a 12-person team building the AI member portal
 
-</div>
+### 研究 &nbsp;research
 
-<table>
-  <tr>
-    <td valign="middle">
-      <img src="https://github.com/NoYume/NoYume/blob/112c90d68c0caab4373bba489a10b94ed56a79fb/media/penguin.gif" />
-    </td>
-    <td valign="middle">
-      <br/>
-      <img src="https://streak-stats.demolab.com?user=noyume&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
-    </td>
-  </tr>
-</table>
+**OopsieVerse: A Safety Benchmark with Damage-Aware Simulation for Robot Manipulation**, RSS 2026<br>
+I led the RoboCasa implementation: 23 damageable objects, 16 kitchen environments and 15 long-horizon tasks.<br>
+[Paper](https://arxiv.org/abs/2606.31993) | [Website](https://robin-lab.cs.utexas.edu/oopsieverse/) | [Code](https://github.com/UT-Austin-RobIn/oopsieverse)
 
+### 現在 &nbsp;now
 
+- Buoy detection for RoboBoat 2027 with [Texas Marine Robotics](https://texasmarinerobotics.com/)
+- Damage-aware robot learning at the [RobIn Lab](https://robin-lab.cs.utexas.edu/)
+- A personal agent workflow to prevent slop
+- [danielwlam.com](https://www.danielwlam.com/), my website
 
+### 作品 &nbsp;projects
+
+- **[danielwlam.com](https://github.com/NoYume/daniellam)**: my personal site, built with Astro on Cloudflare Workers
+- **[SBI Portal](https://github.com/utsbi/portal)**: the Sustainable Building Initiative's member portal; I built its AI assistant, which answers from SBI's files with hybrid vector and keyword search
+- **[Choose Your Adventure](https://github.com/NoYume/Choose-Your-Adventure)**: type a theme and Claude writes a branching adventure to play through
+- **[SafeManiBench](https://github.com/NoYume/SafeManiBench-RoboSuite-Legacy)**: the first version of the OopsieVerse safety benchmark, built on RoboSuite
+
+### 技能 &nbsp;stack
+
+<p>
+  <img src="https://img.shields.io/badge/Python-16181C?style=flat-square&logo=python&logoColor=8FAAD0" alt="Python" />
+  <img src="https://img.shields.io/badge/C-16181C?style=flat-square&logo=c&logoColor=8FAAD0" alt="C" />
+  <img src="https://img.shields.io/badge/C++-16181C?style=flat-square&logo=cplusplus&logoColor=8FAAD0" alt="C++" />
+  <img src="https://img.shields.io/badge/TypeScript-16181C?style=flat-square&logo=typescript&logoColor=8FAAD0" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-16181C?style=flat-square&logo=javascript&logoColor=8FAAD0" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/SQL-16181C?style=flat-square&logo=postgresql&logoColor=8FAAD0" alt="SQL" />
+  <br>
+  <img src="https://img.shields.io/badge/PyTorch-16181C?style=flat-square&logo=pytorch&logoColor=8FAAD0" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/LangGraph-16181C?style=flat-square&logo=langgraph&logoColor=8FAAD0" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/LangChain-16181C?style=flat-square&logo=langchain&logoColor=8FAAD0" alt="LangChain" />
+  <img src="https://img.shields.io/badge/scikit--learn-16181C?style=flat-square&logo=scikitlearn&logoColor=8FAAD0" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/NumPy-16181C?style=flat-square&logo=numpy&logoColor=8FAAD0" alt="NumPy" />
+  <img src="https://img.shields.io/badge/pandas-16181C?style=flat-square&logo=pandas&logoColor=8FAAD0" alt="pandas" />
+  <img src="https://img.shields.io/badge/OpenCV-16181C?style=flat-square&logo=opencv&logoColor=8FAAD0" alt="OpenCV" />
+  <br>
+  <img src="https://img.shields.io/badge/MuJoCo-16181C?style=flat-square" alt="MuJoCo" />
+  <img src="https://img.shields.io/badge/RoboCasa%20%7C%20RoboSuite-16181C?style=flat-square" alt="RoboCasa and RoboSuite" />
+  <img src="https://img.shields.io/badge/ROS-16181C?style=flat-square&logo=ros&logoColor=8FAAD0" alt="ROS" />
+  <br>
+  <img src="https://img.shields.io/badge/FastAPI-16181C?style=flat-square&logo=fastapi&logoColor=8FAAD0" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Postgres-16181C?style=flat-square&logo=postgresql&logoColor=8FAAD0" alt="Postgres" />
+  <img src="https://img.shields.io/badge/Next.js-16181C?style=flat-square&logo=nextdotjs&logoColor=8FAAD0" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Docker-16181C?style=flat-square&logo=docker&logoColor=8FAAD0" alt="Docker" />
+  <img src="https://img.shields.io/badge/Supabase-16181C?style=flat-square&logo=supabase&logoColor=8FAAD0" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Linux-16181C?style=flat-square&logo=linux&logoColor=8FAAD0" alt="Linux" />
+  <img src="https://img.shields.io/badge/Bash-16181C?style=flat-square&logo=gnubash&logoColor=8FAAD0" alt="Bash" />
+  <img src="https://img.shields.io/badge/Git-16181C?style=flat-square&logo=git&logoColor=8FAAD0" alt="Git" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/NoYume/NoYume/112c90d68c0caab4373bba489a10b94ed56a79fb/media/penguin.gif" alt="A pixel art penguin" />
+  <img src="https://streak-stats.demolab.com?user=NoYume&hide_border=true&background=0E0F11&stroke=2A2E35&ring=8FAAD0&fire=8FAAD0&currStreakNum=EEEAE2&sideNums=EEEAE2&currStreakLabel=8FAAD0&sideLabels=949CA8&dates=949CA8" alt="GitHub streak" />
+</p>
