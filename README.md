@@ -27,7 +27,7 @@ I work where robot learning meets production AI software.
 ### 經歷 &nbsp;experience
 
 - **[Salesforce](https://www.salesforce.com/agentforce/)**, SWE Intern, Agentforce: multi-agentic app for voice agents to settle different people's preference on eating
-- **[Lockheed Martin](https://www.lockheedmartin.com/)**, SWE Intern, Modeling & Simulation: llm coding assistants and f-16 helmet display
+- **[Lockheed Martin](https://www.lockheedmartin.com/)**, SWE Intern, Modeling & Simulation: vs coding assistant with mcp/rag and f-16 helmet display
 - **[RobIn Lab](https://robin-lab.cs.utexas.edu/)**, Robotics Research Assistant: helping robot arms break fewer things, in sim kitchens and on a franka
 - **[Texas Marine Robotics](https://texasmarinerobotics.com/)**, Lead Simulation Engineer: teaching our autonomous boat to spot buoys on a tiny computer
 
@@ -46,10 +46,10 @@ Arnav Balaji, Arpit Bahety, Sriniket Ambatipudi, **Daniel Lam**, Junhong Xu, Rob
 
 ### 作品 &nbsp;projects
 
-- **[danielwlam.com](https://github.com/NoYume/daniellam)**, Personal Site: photos, music and a penguin that gets grumpy if you click it too much
-- **[GrubChat](https://github.com/GrubGroup/GrubChat)**, SITE Capstone: voice agents that get a group of friends to agree on where to eat
-- **[SBI Portal](https://github.com/utsbi/portal)**, Student Org: built the ai assistant that digs answers out of sbi's files
-- **[Austin Sound Permits](https://github.com/dysonspheres/soundOrdinanceProject)**, Class Project: why music venues wait about 70 days for a permit and concrete pours don't
+- **[danielwlam.com](https://github.com/NoYume/daniellam)**, Personal Site: photos, music and a interactive penguin for when you click it too much
+- **[GrubChat](https://github.com/GrubGroup/GrubChat)**, Intern Capstone: voice agents that get a group of friends to agree on where to eat
+- **[SBI Portal](https://github.com/utsbi/portal)**, Student Org: built the ai assistant that digs answers out of sbi's and client files, with privacy protection
+- **[Austin Sound Permits](https://github.com/dysonspheres/soundOrdinanceProject)**, Class Project: studies why music venues wait 70 days for a permit and construction doesn't
 
 ### 技能 &nbsp;stack
 
