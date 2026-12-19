@@ -10,8 +10,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1200&color=8FAAD0&center=true&vCenter=true&width=460&lines=robot+learning+%2B+ai+agents;safe+robot+manipulation;buoy+detection+for+roboboat+2027;danielwlam.com" />
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1200&color=3E5F8A&center=true&vCenter=true&width=460&lines=robot+learning+%2B+ai+agents;safe+robot+manipulation;buoy+detection+for+roboboat+2027;danielwlam.com" alt="robot learning + ai agents, safe robot manipulation, buoy detection for roboboat 2027" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1200&color=8FAAD0&center=true&vCenter=true&width=460&lines=robotics+%2B+ai+agents;voice+%2B+multi-agent+llm+systems;safe+robot+manipulation;buoy+detection+for+roboboat+2027;danielwlam.com" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1200&color=3E5F8A&center=true&vCenter=true&width=460&lines=robotics+%2B+ai+agents;voice+%2B+multi-agent+llm+systems;safe+robot+manipulation;buoy+detection+for+roboboat+2027;danielwlam.com" alt="robotics + ai agents, voice + multi-agent llm systems, safe robot manipulation, buoy detection for roboboat 2027, danielwlam.com" />
   </picture>
 </p>
 
@@ -26,16 +26,16 @@ I work where robot learning meets production AI software.
 
 ### 經歷 &nbsp;experience
 
-- **[Salesforce](https://www.salesforce.com/agentforce/)**, Software Engineer Intern, Agentforce (Jun - Aug 2026): voice agent latency from 3.9s to 951ms with split model routing
-- **[Lockheed Martin](https://www.lockheedmartin.com/)**, Software Engineer Intern, Modeling & Simulation (May - Aug 2025): a VS Code assistant on Llama 3.3 70B and MCP, 23% faster code completion for 18 engineers
-- **[RobIn Lab](https://robin-lab.cs.utexas.edu/)**, Robotics Research Assistant (Jan 2025 - now): robot manipulation safety with Prof. Roberto Martín-Martín; damage-aware imitation learning cut real-world damage 60% on a Franka Panda
-- **[Texas Robotics](https://robotics.utexas.edu/)**, Peer Mentor, Robot Learning (2026 - now): mentoring 12 first- and second-year researchers
-- **[Texas Marine Robotics](https://texasmarinerobotics.com/)**, Lead Simulation Engineer (Jan 2026 - now): a YOLO buoy detector for the boat's Jetson Orin Nano, 0.96 mAP50 on a held-out capture session
-- **[Sustainable Building Initiative](https://utsbi.org/)**, Director of Internal Technologies (Aug 2024 - Aug 2026): led a 12-person team building the AI member portal
+- **[Salesforce](https://www.salesforce.com/agentforce/)**, Software Engineer Intern, Agentforce (Jun - Aug 2026): cut voice agent latency from 3.9s to 951ms with split model routing.
+- **[Lockheed Martin](https://www.lockheedmartin.com/)**, Software Engineer Intern, Modeling & Simulation (May - Aug 2025): built a VS Code assistant on Llama 3.3 70B and MCP that made code completion 23% faster for 18 engineers.
+- **[RobIn Lab](https://robin-lab.cs.utexas.edu/)**, Robotics Research Assistant (Jan 2025 - now): cut real-world damage 60% on a Franka Panda with damage-aware imitation learning.
+- **[Texas Robotics](https://robotics.utexas.edu/)**, Peer Mentor, Robot Learning (2026 - now): mentoring 12 first- and second-year researchers.
+- **[Texas Marine Robotics](https://texasmarinerobotics.com/)**, Lead Simulation Engineer (Jan 2026 - now): training a YOLO buoy detector for the boat's NVIDIA Jetson Orin Nano that scores 0.96 mAP50 on a held-out capture session.
 
 ### 研究 &nbsp;research
 
 **OopsieVerse: A Safety Benchmark with Damage-Aware Simulation for Robot Manipulation**, RSS 2026<br>
+Arnav Balaji, Arpit Bahety, Sriniket Ambatipudi, **Daniel Lam**, Junhong Xu, Roberto Martín-Martín<br>
 I led the RoboCasa implementation: 23 damageable objects, 16 kitchen environments and 15 long-horizon tasks.<br>
 [Paper](https://arxiv.org/abs/2606.31993) | [Website](https://robin-lab.cs.utexas.edu/oopsieverse/) | [Code](https://github.com/UT-Austin-RobIn/oopsieverse)
 
@@ -49,9 +49,9 @@ I led the RoboCasa implementation: 23 damageable objects, 16 kitchen environment
 ### 作品 &nbsp;projects
 
 - **[danielwlam.com](https://github.com/NoYume/daniellam)**: my personal site, built with Astro on Cloudflare Workers
+- **[GrubChat](https://github.com/GrubGroup/GrubChat)**: a voice-first app where each friend talks to their own AI agent about what to eat, and an orchestrator agent finds restaurants that suit the whole group
 - **[SBI Portal](https://github.com/utsbi/portal)**: the Sustainable Building Initiative's member portal; I built its AI assistant, which answers from SBI's files with hybrid vector and keyword search
-- **[Choose Your Adventure](https://github.com/NoYume/Choose-Your-Adventure)**: type a theme and Claude writes a branching adventure to play through
-- **[SafeManiBench](https://github.com/NoYume/SafeManiBench-RoboSuite-Legacy)**: the first version of the OopsieVerse safety benchmark, built on RoboSuite
+- **[Austin Sound Permits](https://github.com/dysonspheres/soundOrdinanceProject)**: machine learning on 6,000+ Austin sound permits from 2009-2025 with four classmates; my part showed why outdoor music venues wait about 70 days while concrete pours clear the same day
 
 ### 技能 &nbsp;stack
 
