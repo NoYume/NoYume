@@ -85,7 +85,14 @@ I led the RoboCasa implementation: 23 damageable objects, 16 kitchen environment
   <img src="https://img.shields.io/badge/Git-16181C?style=flat-square&logo=git&logoColor=8FAAD0" alt="Git" />
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/NoYume/NoYume/112c90d68c0caab4373bba489a10b94ed56a79fb/media/penguin.gif" alt="A pixel art penguin" />
-  <img src="https://streak-stats.demolab.com?user=NoYume&hide_border=true&background=0E0F11&stroke=2A2E35&ring=8FAAD0&fire=8FAAD0&currStreakNum=EEEAE2&sideNums=EEEAE2&currStreakLabel=8FAAD0&sideLabels=949CA8&dates=949CA8" alt="GitHub streak" />
-</p>
+<table>
+  <tr>
+    <td valign="middle">
+      <img src="https://raw.githubusercontent.com/NoYume/NoYume/112c90d68c0caab4373bba489a10b94ed56a79fb/media/penguin.gif" alt="A pixel art penguin" />
+    </td>
+    <td valign="middle">
+      <br/>
+      <img src="https://streak-stats.demolab.com?user=NoYume&hide_border=true&background=0E0F11&stroke=2A2E35&ring=8FAAD0&fire=8FAAD0&currStreakNum=EEEAE2&sideNums=EEEAE2&currStreakLabel=8FAAD0&sideLabels=949CA8&dates=949CA8" alt="GitHub streak" />
+    </td>
+  </tr>
+</table>
